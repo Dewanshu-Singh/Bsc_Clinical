@@ -30,7 +30,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 100px; /* Offset for sticky navbar */
+  scroll-padding-top: 115px; /* Offset for two-tier sticky navbar */
 }
 
 * {
@@ -203,7 +203,7 @@ html {
   scroll-behavior: smooth;
 }
  /* Responsive Overrides */
-@media (max-width: 900px) {
+@media (max-width: 980px) {
   .desktop-links {
     display: none !important;
   }
